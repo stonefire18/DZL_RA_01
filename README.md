@@ -1,9 +1,6 @@
 # DZL_RA_01
 Regulatory Authorities Overview and CTD Document Sorting – DocZelo Life Sciences Internship Task 01. Visibility
 
-# DZL_RA_01
-## Regulatory Authorities Overview & CTD Document Sorting
-
 **Internship:** Regulatory Affairs Internship  
 **Organization:** DocZelo Life Sciences  
 **Task:** Week 01 – Task 01  
